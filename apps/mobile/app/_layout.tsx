@@ -1,9 +1,8 @@
-// All import statements remain the same except you need to import `useSession` from your `ctx.tsx` file.
-
 import { Stack } from "expo-router";
-import { SplashScreenController } from "./splash";
+import SplashScreenController from "./splash";
 import { SessionProvider, useSession } from "@/providers/AuthProvider/AuthProvider";
 import { GluestackUIProvider } from "@quizz-app/ui";
+import "../global.css";
 
 
 
@@ -16,7 +15,6 @@ export default function Root() {
         <RootNavigator />
       </SessionProvider>
     </GluestackUIProvider>
-
   );
 }
 function RootNavigator() {
@@ -31,6 +29,8 @@ function RootNavigator() {
       <Stack.Protected guard={!session}>
         <Stack.Screen name="sign-in" />
       </Stack.Protected>
+
+      <Stack.Screen name={"+not-found"}/>
     </Stack>
   );
 }

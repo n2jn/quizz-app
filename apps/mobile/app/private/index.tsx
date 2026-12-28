@@ -1,4 +1,4 @@
-import { useSession } from '@/src/providers/AuthProvider/AuthProvider';
+import { useSession } from '@/providers/AuthProvider/AuthProvider';
 import { Text, View } from 'react-native';
 
 

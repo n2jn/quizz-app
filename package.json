@@ -13,20 +13,30 @@
   "scripts": {
     "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules",
     "postinstall": "npm run setup",
-    "setup": "echo 'Monorepo setup complete'"
+    "setup": "echo 'Monorepo setup complete'",
+    "mobile": "npm run start --workspace=mobile",
+    "mobile:start": "npm run start --workspace=mobile",
+    "mobile:android": "npm run android --workspace=mobile",
+    "mobile:ios": "npm run ios --workspace=mobile",
+    "mobile:web": "npm run web --workspace=mobile",
+    "mobile:lint": "npm run lint --workspace=mobile",
+    "deps:check": "syncpack list-mismatches",
+    "deps:fix": "syncpack fix-mismatches",
+    "deps:list": "syncpack list",
+    "deps:format": "syncpack format"
   },
-  "dependencies": {},
   "devDependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-native": "0.81.5",
-    "react-native-web": "~0.21.0",
-    "react-native-svg": "^15.15.1",
     "@gluestack-ui/core": "^3.0.12",
     "@gluestack-ui/utils": "^3.0.13",
     "@gluestack/ui-next-adapter": "^3.0.3",
-    "@types/react": "~19.1.0",
-    "typescript": "~5.9.2",
-    "eslint": "^9.25.0"
+    "@types/react": "19.1.0",
+    "eslint": "^9.25.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-svg": "15.15.1",
+    "react-native-web": "0.21.0",
+    "syncpack": "13.0.4",
+    "typescript": "~5.9.2"
   }
 }

@@ -1,4 +1,4 @@
-import { useSession } from '@/src/providers/AuthProvider/AuthProvider';
+import { useSession } from '@/providers/AuthProvider/AuthProvider';
 import { router } from 'expo-router';
 import { Text, View } from 'react-native';
 
@@ -11,7 +11,7 @@ export default function SignIn() {
         onPress={() => {
           signIn();
           // Navigate after signing in. You may want to tweak this to ensure sign-in is successful before navigating.
-          router.replace('/');
+          //router.replace('/');
         }}>
         Sign In
       </Text>

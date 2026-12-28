@@ -3,9 +3,8 @@ import { useSession } from './../src/providers/AuthProvider/AuthProvider';
 
 SplashScreen.preventAutoHideAsync();
 
-export function SplashScreenController() {
+export default function SplashScreenController() {
   const { isLoading } = useSession();
-
   if (!isLoading) {
     SplashScreen.hide();
   }

@@ -1,0 +1,16 @@
+{
+  "name": "@quizz-app/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "files": [
+    "base.js",
+    "react-native.js",
+    "node.js"
+  ],
+  "devDependencies": {
+    "eslint": "^9.25.0",
+    "@typescript-eslint/eslint-plugin": "^8.48.1",
+    "@typescript-eslint/parser": "^8.48.1"
+  }
+}

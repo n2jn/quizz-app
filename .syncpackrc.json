@@ -1,0 +1,56 @@
+{
+  "$schema": "https://unpkg.com/syncpack@13.0.4/dist/schema.json",
+  "versionGroups": [
+    {
+      "label": "Ensure all React packages use the same version",
+      "packages": ["**"],
+      "dependencies": ["react", "react-dom"],
+      "pinVersion": "19.1.0"
+    },
+    {
+      "label": "Ensure all React Native packages use the same version",
+      "packages": ["**"],
+      "dependencies": ["react-native"],
+      "pinVersion": "0.81.5"
+    },
+    {
+      "label": "Ensure all TypeScript packages use the same version",
+      "packages": ["**"],
+      "dependencies": ["typescript"],
+      "pinVersion": "~5.9.2"
+    },
+    {
+      "label": "Ensure all ESLint packages use the same version",
+      "packages": ["**"],
+      "dependencies": ["eslint"],
+      "pinVersion": "^9.25.0"
+    },
+    {
+      "label": "Ensure @gluestack-ui/core uses the same version",
+      "packages": ["**"],
+      "dependencies": ["@gluestack-ui/core"],
+      "pinVersion": "^3.0.12"
+    },
+    {
+      "label": "Ensure @gluestack-ui/utils uses the same version",
+      "packages": ["**"],
+      "dependencies": ["@gluestack-ui/utils"],
+      "pinVersion": "^3.0.13"
+    },
+    {
+      "label": "Ensure @gluestack/ui-next-adapter uses the same version",
+      "packages": ["**"],
+      "dependencies": ["@gluestack/ui-next-adapter"],
+      "pinVersion": "^3.0.3"
+    }
+  ],
+  "semverGroups": [
+    {
+      "label": "Use consistent semver ranges for all dependencies",
+      "packages": ["**"],
+      "dependencies": ["**"],
+      "range": ""
+    }
+  ],
+  "dependencyTypes": ["dev", "peer", "prod"]
+}
